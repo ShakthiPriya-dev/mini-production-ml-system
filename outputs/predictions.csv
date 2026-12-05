@@ -1,0 +1,3 @@
+record_id,churn_probability,predicted_churn
+SAMPLE-001,0.7774602813499611,True
+SAMPLE-002,0.025506241574240446,False
